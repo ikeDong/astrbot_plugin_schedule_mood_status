@@ -1,0 +1,7 @@
+name: astrbot_plugin_schedule_mood_status
+display_name: 日程心情状态
+desc: 根据 life_scheduler 生成的每日程自动切换 QQ 心情状态
+version: v0.1.0
+author: astrbot
+repo: ""
+astrbot_version: ">=4.16,<5"

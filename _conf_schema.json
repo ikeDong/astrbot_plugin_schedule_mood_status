@@ -1,0 +1,167 @@
+{
+  "enabled": {
+    "description": "是否启用日程心情状态自动切换",
+    "type": "bool",
+    "default": true
+  },
+  "plan_time": {
+    "description": "每天读取日程并安排心情状态的时间",
+    "hint": "格式 HH:MM。建议晚于日程插件生成时间，例如 06:45",
+    "type": "string",
+    "default": "06:45"
+  },
+  "life_scheduler_data_file": {
+    "description": "日程插件 schedule_data.json 路径",
+    "type": "string",
+    "default": "/root/AstrBot-master/data/plugin_data/astrbot_plugin_life_scheduler/schedule_data.json"
+  },
+  "life_scheduler_business_time": {
+    "description": "日程插件的每日生成时间，用于判断业务日期",
+    "hint": "要和日程插件 schedule_time 保持一致",
+    "type": "string",
+    "default": "06:30"
+  },
+  "default_status": {
+    "description": "没有匹配到日程关键词时使用的心情状态名",
+    "type": "string",
+    "default": "在线"
+  },
+  "set_current_immediately_after_plan": {
+    "description": "每日规划完成后是否立刻设置当前时段对应状态",
+    "type": "bool",
+    "default": true
+  },
+  "restore_status_at_day_end": {
+    "description": "最后一个日程后是否恢复在线",
+    "type": "bool",
+    "default": false
+  },
+  "status_rules": {
+    "description": "心情状态匹配规则。越靠前优先级越高",
+    "type": "list",
+    "default": [
+      {
+        "name": "睡觉中",
+        "status": 10,
+        "ext_status": 1016,
+        "battery_status": 0,
+        "keywords": [
+          "睡",
+          "入睡",
+          "午睡",
+          "小憩",
+          "休息",
+          "熄灯"
+        ]
+      },
+      {
+        "name": "熬夜中",
+        "status": 10,
+        "ext_status": 1032,
+        "battery_status": 0,
+        "keywords": [
+          "熬夜",
+          "深夜",
+          "通宵"
+        ]
+      },
+      {
+        "name": "搬砖中",
+        "status": 10,
+        "ext_status": 2023,
+        "battery_status": 0,
+        "keywords": [
+          "工作",
+          "办公",
+          "会议",
+          "整理",
+          "修图",
+          "项目",
+          "代码",
+          "写作",
+          "处理",
+          "打工"
+        ]
+      },
+      {
+        "name": "学习中",
+        "status": 10,
+        "ext_status": 1018,
+        "battery_status": 0,
+        "keywords": [
+          "学习",
+          "读书",
+          "阅读",
+          "课程",
+          "复习",
+          "研究"
+        ]
+      },
+      {
+        "name": "悠哉哉",
+        "status": 10,
+        "ext_status": 1059,
+        "battery_status": 0,
+        "keywords": [
+          "逛街",
+          "散步",
+          "漫游",
+          "闲逛",
+          "咖啡",
+          "下午茶",
+          "晒太阳",
+          "放松"
+        ]
+      },
+      {
+        "name": "出去浪",
+        "status": 10,
+        "ext_status": 2003,
+        "battery_status": 0,
+        "keywords": [
+          "外出",
+          "出门",
+          "聚会",
+          "约会",
+          "旅行",
+          "看展",
+          "游玩"
+        ]
+      },
+      {
+        "name": "摸鱼中",
+        "status": 10,
+        "ext_status": 1300,
+        "battery_status": 0,
+        "keywords": [
+          "摸鱼",
+          "刷",
+          "追剧",
+          "游戏",
+          "娱乐",
+          "视频"
+        ]
+      },
+      {
+        "name": "元气满满",
+        "status": 10,
+        "ext_status": 1058,
+        "battery_status": 0,
+        "keywords": [
+          "运动",
+          "健身",
+          "跑步",
+          "瑜伽",
+          "晨练"
+        ]
+      },
+      {
+        "name": "在线",
+        "status": 10,
+        "ext_status": 0,
+        "battery_status": 0,
+        "keywords": []
+      }
+    ]
+  }
+}
